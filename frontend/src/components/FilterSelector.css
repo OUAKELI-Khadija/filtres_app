@@ -1,0 +1,47 @@
+.filter-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.filter-select {
+  width: 100%;
+  padding: 0.6rem 0.8rem;
+  border: 1.5px solid #d0d5e8;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  color: #222;
+  background: white;
+  cursor: pointer;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.filter-select:focus {
+  border-color: #4361ee;
+}
+
+/* Badge de catégorie */
+.category-badge {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 20px;
+  width: fit-content;
+}
+
+.cat-linéaire {
+  background: #e8f0fe;
+  color: #3a56d4;
+}
+
+.cat-nonlinéaire {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.cat-contours {
+  background: #fff3e0;
+  color: #e65100;
+}

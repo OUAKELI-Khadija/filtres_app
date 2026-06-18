@@ -1,0 +1,105 @@
+/* ── Reset de base ── */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #f0f2f5;
+  color: #222;
+  min-height: 100vh;
+}
+
+/* ── En-tête ── */
+.app-header {
+  background: linear-gradient(135deg, #1a1a2e, #16213e);
+  color: white;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.app-header h1 {
+  font-size: 2rem;
+  margin-bottom: 0.4rem;
+}
+
+.app-header p {
+  color: #aac4ff;
+  font-size: 0.95rem;
+}
+
+/* ── Corps principal : deux colonnes ── */
+.app-main {
+  display: flex;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ── Panneaux ── */
+.panel {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.panel-left {
+  flex: 0 0 320px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.panel-right {
+  flex: 1;
+}
+
+/* ── Bouton principal ── */
+.btn-apply {
+  width: 100%;
+  padding: 0.85rem;
+  background: #4361ee;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.btn-apply:hover:not(:disabled) {
+  background: #3a56d4;
+  transform: translateY(-1px);
+}
+
+.btn-apply:disabled {
+  background: #b0b8e0;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* ── Message d'erreur ── */
+.error-msg {
+  background: #fff0f0;
+  color: #c0392b;
+  border: 1px solid #f5c6cb;
+  border-radius: 8px;
+  padding: 0.7rem 1rem;
+  font-size: 0.9rem;
+}
+
+/* ── Responsive mobile ── */
+@media (max-width: 768px) {
+  .app-main {
+    flex-direction: column;
+  }
+  .panel-left {
+    flex: none;
+    width: 100%;
+  }
+}
